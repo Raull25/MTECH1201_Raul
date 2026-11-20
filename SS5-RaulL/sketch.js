@@ -1,5 +1,5 @@
 /*
-Name: [Raul Luna]
+Name: Raul Luna
 Title: Growing Circles
 Instructions:
  - Move the mouse to change the circle size
