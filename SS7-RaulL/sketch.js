@@ -40,7 +40,6 @@ function setup() {
   
 }
 
-
 function draw() {
   background(240, 192, 0);
 
